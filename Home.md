@@ -6,7 +6,7 @@ También tiene la posibilidad de que un monitor del gimnasio, pueda consultar, m
 ## Comenzando 🚀
 
 ### Para descargar la app
----enlace
+https://drive.google.com/open?id=1HT3Vmfy7SAptJlt2MwvpK7Df9yiTQl2k
 
 
 ### Para ver el vídeo promocional de la app
