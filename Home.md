@@ -14,7 +14,7 @@ https://drive.google.com/open?id=1Z2jmnGhI2vuYiXaslFHkMrzCEDq-C6dK
 
 
 ### Para ver el documento funcional de la app
-https://drive.google.com/open?id=1td0hNdFhfV0ICXzoPDGY0JZAnRGozJ3H
+https://drive.google.com/open?id=16oG7Z8YjuT6gFrbRcsQTPDgUcHCEbSJw
 
 
 ### Para descarga del proyecto
