@@ -39,9 +39,13 @@ https://www.eclipse.org/downloads/download.php?file=/oomph/epp/2019-03/R/eclipse
 Para probar la aplicación existen usuarios de prueba en la base de datos, puede elegirse cualquiera de ellos para probar la aplicación:
 
 Nombre de usuario: Cliente1      Identificador: 1      Tipo: Cliente
+
 Nombre de usuario: Monitor1      Identificador: 2      Tipo: Monitor
+
 Nombre de usuario: Cliente2      Identificador: 3      Tipo: Cliente
+
 Nombre de usuario: Monitor2      Identificador: 4      Tipo: Monitor
+
 
 ## Construido con 🛠️
 
