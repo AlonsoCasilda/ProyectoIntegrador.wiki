@@ -18,7 +18,7 @@ https://drive.google.com/open?id=16oG7Z8YjuT6gFrbRcsQTPDgUcHCEbSJw
 
 
 ### Para descarga del proyecto
-https://drive.google.com/open?id=11ad-ejqO7Q0oVm2MHMlAI5Hrj2phkftG
+https://drive.google.com/open?id=1DsQwcKYD68qwOH3MDJepxlXRd7Gu2HYu
 
 
 ### Pre-requisitos 📋
