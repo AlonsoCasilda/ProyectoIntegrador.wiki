@@ -76,8 +76,9 @@ Version 1.0
 
 ## Autores ✒️
 
-* **Carlos Pardos Sevilla** - *
-* **Daniel ALonso Casilda** - * 
+* ** Carlos Pardos Sevilla ** - *
+* ** Daniel ALonso Casilda ** - *
+* ** Yago Iglesias Díaz    ** - *  
 
 ## Licencia 📄
 
